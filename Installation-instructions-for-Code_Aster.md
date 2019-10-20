@@ -5,7 +5,7 @@ There are two possible ways to install the Code_Aster solver on your system.
 * The easiest and most intuitive way, is to install Salome-Meca. This is a user-friendly Code_Aster implementation, that also provides pre- and post-processing software. It can be used to create the mesh and model, and it also provides the post-processing software ParaVis.
 * The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with PreCICE.
 
-To install Code_Aster, downloaded the full package on [www.code-aster.org](www.code-aster.org), under DOWNLOAD. It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
+To install Code_Aster, download the full package on [www.code-aster.org](www.code-aster.org), under DOWNLOAD. It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
 
 #### Dependencies
 
@@ -45,7 +45,7 @@ python3 setup.py install --prefix=$ASTER_ROOT
 ``` 
 For the root it is recommended to use a path different from `/opt/aster` (e.g. `~/Desktop` to install it on the desktop).
 
-The terminal will now output information about the configurations of the installation. It should be made sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some dependencies (such as nedit, geany or gvim) are not found. This is not a problem, since these are not relevant for the installation. Once it has beeen confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
+The terminal will now output information about the configurations of the installation. It should be made sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some dependencies (such as nedit, geany or gvim) are not found. This is not a problem, since these are not relevant for the installation. Once it has been confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
 
 Code_Aster and the included tools will now be built. This can take a while.
 After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the versions are listed below:
@@ -60,7 +60,7 @@ After the installation is done, check that all tools have been installed correct
 * mumps 5.1.2
 * homard 11.12
 
-Once all the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`):
+Once the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`):
 
 ```
 source $ASTER_ROOT/etc/codeaster/profile.sh
