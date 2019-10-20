@@ -5,7 +5,7 @@ There are two possible ways to install the Code_Aster solver on your system.
 * The easiest and most intuitive way, is to install Salome-Meca. This is a user-friendly Code_Aster implementation, that also provides pre- and post-processing software. It can be used to create the mesh and model, and it also provides the post-processing software ParaVis.
 * The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with PreCICE.
 
-To install Code_Aster, download the full package on [www.code-aster.org](www.code-aster.org), under DOWNLOAD. It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
+To install Code_Aster, download the full package on [code-aster.org](https://www.code-aster.org/), under DOWNLOAD. It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
 
 #### Dependencies
 
