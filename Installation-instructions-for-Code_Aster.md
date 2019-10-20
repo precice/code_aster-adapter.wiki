@@ -1,5 +1,3 @@
-## Guide for the Installation of Code_Aster
-
 This guide is meant for those who are not yet familiar with Code_Aster. It will give a brief overview of the installation procedure for a working Code_Aster solver.
 
 There are two possible ways to install the Code_Aster solver on your system.
