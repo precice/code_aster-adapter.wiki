@@ -60,6 +60,8 @@ After the installation is done, check that all tools have been installed correct
 * mumps 5.1.2
 * homard 11.12
 
+![Terminal output for a successfull installation](https://github.com/precice/code_aster-adapter/wiki/Successfull_Installation1_ctd.png)
+
 Once the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`):
 
 ```
