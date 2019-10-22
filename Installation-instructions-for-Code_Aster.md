@@ -47,6 +47,8 @@ For the root it is recommended to use a path different from `/opt/aster` (e.g. `
 
 The terminal will now output information about the configurations of the installation. It should be made sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some dependencies (such as nedit, geany or gvim) are not found. This is not a problem, since these are not relevant for the installation. Once it has been confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
 
+![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/Configurations1_ctd.png)
+
 Code_Aster and the included tools will now be built. This can take a while.
 After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the versions are listed below:
 
@@ -78,5 +80,7 @@ as_run --vers=14.4 --test forma01a
 ```
 
 For a correct installation of the Code_Aster solver, the output should be --- DIAGNOSTIC JOB : OK.
+
+!['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/Diagnostic_Job_OK_ctd.png)
 
 If anything fails, please have a look at the Code\_Aster documentation, and feel free to post any question here.
