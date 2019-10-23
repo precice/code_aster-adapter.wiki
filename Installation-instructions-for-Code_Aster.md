@@ -3,9 +3,9 @@ This guide is meant for those who are not yet familiar with Code_Aster. It will 
 There are two possible ways to install the Code_Aster solver on your system.
 
 * The easiest and most intuitive way, is to install Salome-Meca. This is a user-friendly Code_Aster implementation, that also provides pre- and post-processing software. It can be used to create the mesh and model, and it also provides the post-processing software ParaVis.
-* The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with PreCICE.
+* The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with preCICE.
 
-To install Code_Aster, download the full package on [code-aster.org](https://www.code-aster.org/), under DOWNLOAD. It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
+To install Code_Aster, download the full package on [code-aster.org](https://www.code-aster.org/), under [download](https://www.code-aster.org/spip.php?rubrique21). It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
 
 #### Dependencies
 
@@ -29,8 +29,6 @@ The Code_Aster package includes the tools that are called by Code_Aster. However
 * tk
 * zlib1g-dev
 
-You can check whether you have a dependency installed by using e.g. synaptic.
-
 #### Configuration
 
 Extract the package. Inside it you will find a folder `\SRC\` which contains the source code for Code_Aster, and all the tools that it calls.
@@ -49,8 +47,8 @@ The terminal will now output information about the configurations of the install
 
 ![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/Configurations1_ctd.png)
 
-Code_Aster and the included tools will now be built. This can take a while.
-After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the versions are listed below:
+Code_Aster and the bundled dependencies will now be built. This can take a while.
+After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the bundled dependency versions are listed below:
 
 * hdf5 1.10.3
 * med 4.0.0
@@ -70,7 +68,7 @@ Once the solver has been installed successfully, add the following line to the b
 source $ASTER_ROOT/etc/codeaster/profile.sh
 ```
 
-This line will make sure that once the user runs the solver with the `as_run` command, Code_Aster will initiate. **DO NOT** install the `code-aster-run` package which may be suggested by some systems. This is an older package of Code_Aster, and should be removed if it has been installed. For `$ASTER_ROOT` use the same path, that was used as prefix for installing Code_Aster.
+This line will make sure that once the user runs the solver with the `as_run` command, Code_Aster will initiate. **DO NOT** install the `code-aster-run` package which may be suggested by your operating system. This is an older package of Code_Aster, and should be removed if it has been installed. For `$ASTER_ROOT` use the same path, that was used as prefix for installing Code_Aster.
 
 #### Test
 
@@ -83,4 +81,4 @@ For a correct installation of the Code_Aster solver, the output should be --- DI
 
 !['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/Diagnostic_Job_OK_ctd.png)
 
-If anything fails, please have a look at the Code\_Aster documentation, and feel free to post any question here.
+If anything fails, please have a look at the Code\_Aster documentation, and feel free to post any questions [here](https://www.precice.org/resources/#contact).
