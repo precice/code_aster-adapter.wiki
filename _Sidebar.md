@@ -5,9 +5,12 @@
 * [Get Code_Aster](https://github.com/precice/code_aster-adapter/wiki/Installation-instructions-for-Code_Aster)
 
 ## 2. Coupling with Code_Aster
+
+### Installing the Adapter
+
 * [Code_Aster-Adapter](Code_Aster-Adapter-Installation-Instructions)
 
-## 3. Getting started - Tutorials
+### Tutorials
 
 * [Flow-over-plate](Flow-over-plate-Code_Aster-Tutorial)
 
