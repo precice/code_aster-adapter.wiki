@@ -1,7 +1,7 @@
 This page is meant for those who use Code_Aster, and wish to find more information about it. The Documentation on the website can be quite deterring to those who are not familiar with its structure. In this page, the available documentation on Code_Aster is laid-out in a more beginner friendly fashion.
 
 To the very first beginners in Code_Aster, it is advisable to have a look at the following book: 
-Beginning with Code_Aster. A Practical Introduction to Finite Element Method Using Code_Aster and Gmsh - By Jean-Pierre Aubry ([Link here]((https://framabook.org/beginning-with-code_aster/)))
+Beginning with Code_Aster. A Practical Introduction to Finite Element Method Using Code_Aster and Gmsh - By Jean-Pierre Aubry ([Link here](https://framabook.org/beginning-with-code_aster/))
 
 ## Documentation on Code-Aster.org
 
