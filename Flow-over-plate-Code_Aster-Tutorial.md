@@ -50,7 +50,7 @@ Because the Code_Aster command files can be supplemented by python code, the Cod
 #### Running the Test-case
 Now all that needs to be done, is that the you need to specify the preCICE root directory. You can do this with
 ```
-export $PRECICE_ROOT
+export PRECICE_ROOT=$PRECICE_ROOT
 ```
 
 Now you will receive an error in French saying that _**fort.91 is not an existing file.**_
