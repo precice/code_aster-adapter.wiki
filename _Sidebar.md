@@ -1,7 +1,7 @@
 [Wiki home](Home)
 
 ## 1. Getting started
-* [Get preCICE](https://github.com/precice/precice/wiki)
+* [Get preCICE](https://github.com/precice/precice/wiki/Get-preCICE)
 * [Get Code_Aster](https://github.com/precice/code_aster-adapter/wiki/Installation-instructions-for-Code_Aster)
 
 ## 2. Coupling with Code_Aster
