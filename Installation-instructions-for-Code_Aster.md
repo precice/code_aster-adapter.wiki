@@ -1,39 +1,30 @@
-This guide is meant for those who are not yet familiar with Code_Aster. It will give a brief overview of the installation procedure for a working Code_Aster solver.
+This guide is meant as a brief overview for those who are not yet familiar with Code_Aster. Please consult the [official documentation of Code_Aster](https://www.code-aster.org/V2/spip.php?article274) for any issues.
 
-There are two possible ways to install the Code_Aster solver on your system.
+There are two possible ways to install the Code_Aster solver on your system:
 
-* The easiest and most intuitive way, is to install Salome-Meca. This is a user-friendly Code_Aster implementation, that also provides pre- and post-processing software. It can be used to create the mesh and model, and it also provides the post-processing software ParaVis.
-* The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with preCICE.
+1. The easiest and most intuitive way, is to install Salome-Meca. This is a user-friendly Code_Aster implementation, that also provides pre- and post-processing software. It can be used to create the mesh and model, and it also provides the post-processing software ParaVis.
+2. The second method to install Code_Aster on your system is to download a package containing the Code_Aster source code. This grants the possibility to run the Code_Aster solver from a script, but brings about some additional complexities during installation. This implementation of Code_Aster is supported for coupling with preCICE.
 
-To install Code_Aster, download the full package on [code-aster.org](https://www.code-aster.org/), under [download](https://www.code-aster.org/spip.php?rubrique21). It is recommended to install a stable version of Code_Aster. For this guideline, version 14.4 will be installed.
+To install Code_Aster, download the full package on [code-aster.org](https://www.code-aster.org/), under [download](https://www.code-aster.org/spip.php?rubrique21). It is recommended to install a stable version of Code_Aster (here 14.4).
 
 #### Dependencies
 
-The Code_Aster package includes the tools that are called by Code_Aster. However, some elementary tools are required on your system. Make sure you have the following dependencies:
+Make sure to have the [code_aster dependencies](https://www.code-aster.org/V2/spip.php?article273) installed before building code_aster.
 
-* bison
-* cmake
-* flex
-* g++
-* gcc
-* gfortran
-* grace
-* liblapack-dev
-* libblas-dev, libblas-dev or libopenblas-dev
-* libboost-numpy-dev
-* libboost-python-dev
-* make
-* python3
-* python3-dev
-* python3-numpy
-* tk
-* zlib1g-dev
+For Ubuntu, you may install the following packages:
+```bash
+bison cmake make flex g++ gcc gfortran\
+grace liblapack-dev libblas-dev\
+libboost-numpy-dev libboost-python-dev\
+python3 python3-dev python3-numpy\
+tk zlib1g-dev
+```
 
 #### Configuration
 
-Extract the package. Inside it you will find a folder `\SRC\` which contains the source code for Code_Aster, and all the tools that it calls.
+Extract the package. Inside it you will find a folder `SRC/` which contains the source code for Code_Aster, and all the tools that it calls.
 
-In the `setup.cfg` file you can set the root of the Code_Aster directory, the preferred compiler, and some root directories to dependencies. The latter can be useful when the installation of Code_Aster fails. For this guide the `setup.cfg` is left unchanged.
+In the `setup.cfg` file you can set the preferred root directory of the Code_Aster installation, the preferred compiler, and some paths to dependencies. The latter can be a good first thing to check if the installation of Code_Aster fails due to unresolved dependencies. For this guide, we only set the `ASTER_ROOT` and leave the rest of the `setup.cfg` unchanged.
 
 #### Installation
 
