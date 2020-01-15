@@ -34,8 +34,14 @@ We additionally need:
 
 ### Generating the Export file
 
-The solid.export file that is included in the zip file is not configured to your local system. You can do this by starting ASTK from your terminal by typing `$astk` and simply hitting enter. From within ASTK open a file, and navigate to solid.astk which is in the solid folder.
-In the Base path field, set the path to the solid folder. Create solid.mess, solid.resu, solid.rmed. For the .comm files, make sure that adapter.comm has UNIT=1, def.comm has UNIT=91 and config.comm has UNIT=90. adapter.comm is the command file that is installed with the [Code_Aster-adapter](Code_Aster-Adapter-Installation-Instructions). For the other files ASTK will give the default UNIT values. Make sure that these correspond with the values in the image below. Lastly, make sure that in ASTK the nodebug mode is toggled. Now that you have updated the solid.astk file, save and export it. Overwrite the solid.export file, and check if solid.export contains values and paths that correspond to your system.
+The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK:
+1. Start `astk` from your terminal.
+2. Click "File > Open..." and select the file `solid/solid.astk`.
+3. In the Base path field, set the path to your `solid/` directory.
+4. Create `solid.mess`, `solid.resu`, `solid.rmed`.
+5. For the `.comm` files, make sure that `adapter.comm` is assigned to `UNIT=1`, `def.comm` is assigned to `UNIT=91`, and `config.comm` has `UNIT=90`. The `adapter.comm` is the command file that comes with the [Code_Aster adapter](Code_Aster-Adapter-Installation-Instructions). For the rest of the files, ASTK will give the default UNIT values. Make sure that these correspond to the values in the image below (**TODO**: Add image). Lastly, make sure that in ASTK, the `nodebug` mode is toggled (**TODO:** Enabled or disabled?).
+6. Now that you have updated the `solid.astk` file, save and export it.
+7. Overwrite the provided `solid.export` file with the generated one. (**TODO:** Do we even need to give a `solid.export` file, since we are overwriting it?)
 
 ### System-specific paths
 
