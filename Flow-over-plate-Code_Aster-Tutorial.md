@@ -42,7 +42,7 @@ In the Base path field, set the path to the solid folder. Create solid.mess, sol
 ## Running the coupled simulation
 
 Before you can run the test-case, some paths need to be changed:
-* In `solid/solid.export`, change the paths in lines 38 to 44 respectively to your local system. Make sure to leave the codes after the paths (e.g. `D 20`, `R 6`, etc.). (**TODO:** Move to tutorial) For example:
+* In `solid/solid.export`, change the paths in lines 38 to 44 respectively to your local system. Make sure to leave the codes after the paths (e.g. `D 20`, `R 6`, etc.). For example:
    ```
    F comm /path/to/code_aster-adapter/cht/adapter.comm D  1
    F mmed /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.mmed D  20
@@ -52,7 +52,7 @@ Before you can run the test-case, some paths need to be changed:
    F rmed /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.rmed R  80
    F resu /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.resu R  8
    ```
-* In `config.comm`, change the `base-path` in line 2 to the path of the tutorial folder on your local system. (**TODO:** Move to tutorial) For example:
+* In `config.comm`, change the `base-path` in line 2 to the path of the tutorial folder on your local system. For example:
    ```
    {'base-path': '/path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster',
    ```
