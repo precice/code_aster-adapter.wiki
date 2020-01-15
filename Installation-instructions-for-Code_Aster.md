@@ -20,11 +20,11 @@ python3 python3-dev python3-numpy\
 tk zlib1g-dev
 ```
 
-#### Configuration
+#### Configuration of the build system
 
 Extract the package. Inside it you will find a folder `SRC/` which contains the source code for Code_Aster, and all the tools that it calls.
 
-In the `setup.cfg` file you can set the preferred root directory of the Code_Aster installation, the preferred compiler, and some paths to dependencies. The latter can be a good first thing to check if the installation of Code_Aster fails due to unresolved dependencies. For this guide, we only set the `ASTER_ROOT` and leave the rest of the `setup.cfg` unchanged.
+In the `setup.cfg` file you can set the root directory of the Code_Aster installation (the path where you extracted Code_Aster), the preferred compiler, and some paths to dependencies. The latter can be a good first thing to check if the installation of Code_Aster fails due to unresolved dependencies. For this guide, we only set the `ASTER_ROOT` and leave the rest of the `setup.cfg` unchanged.
 
 #### Installation
 
@@ -32,9 +32,7 @@ To initiate the installation of Code_Aster, redirect the terminal to the locatio
 ```
 python3 setup.py install --prefix=$ASTER_ROOT
 ``` 
-For the root it is recommended to use a path different from `/opt/aster` (e.g. `~/Desktop` to install it on the desktop).
-
-The terminal will now output information about the configurations of the installation. It should be made sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some dependencies (such as nedit, geany or gvim) are not found. This is not a problem, since these are not relevant for the installation. Once it has been confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
+The installation will ask you to confirm the automatically-set environment soon after it starts. Make sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some optional dependencies (such as nedit, geany or gvim) are not found, this is not a problem. Once confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
 
 ![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/Configurations1_ctd.png)
 
