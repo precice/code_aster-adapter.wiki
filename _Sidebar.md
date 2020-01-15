@@ -9,4 +9,3 @@
 ## Tutorials
 
 * [Flow-over-plate](Flow-over-plate-Code_Aster-Tutorial)
-* [Heat Echanger](Heat-Exchanger-Code_Aster-Tutorial)
