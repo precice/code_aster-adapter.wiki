@@ -30,12 +30,6 @@ We additionally need:
 
 * `solid.rmed`: **TODO**
 
-We can run the case using the `runall.sh` script. This script runs the following command that initiates the Code_Aster simulation:
-```
-as_run --run solid/solid.export
-```
-Running the script by using `./runall.sh` will, however, not work yet. We must first generate the correct export files.
-
 ## Configuration
 
 ### Generating the Export file
@@ -64,6 +58,11 @@ Before you can run the test-case, some paths need to be changed:
 ## Running the coupled simulation
 
 Everything is now set for your first OpenFOAM-Code_Aster coupling. Run `runFluid.sh` and `runSolid.sh` in two separate terminals to start the coupled simulation.
+
+The `runFluid.sh` prepares and runs the OpenFOAM case, as described in the respective [OpenFOAM-OpenFOAM tutorial](https://github.com/precice/openfoam-adapter/wiki/Running-the-simulation). The `runSolid.sh` scripts starts Code_Aster:
+```
+as_run --run solid/solid.export
+```
 
 ## Quick Tutorial
 
