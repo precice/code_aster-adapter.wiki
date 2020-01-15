@@ -37,7 +37,7 @@ The installation will ask you to confirm the automatically-set environment soon 
 ![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/Configurations1_ctd.png)
 
 Code_Aster and the bundled dependencies will now be built. This can take a while.
-After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the bundled dependency versions are listed below:
+After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the bundled dependency versions are:
 
 * hdf5 1.10.3
 * med 4.0.0
@@ -51,13 +51,13 @@ After the installation is done, check that all tools have been installed correct
 
 ![Terminal output for a successfull installation](https://github.com/precice/code_aster-adapter/wiki/Successfull_Installation1_ctd.png)
 
-Once the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`):
+Once the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`) and start a new session:
 
 ```
 source $ASTER_ROOT/etc/codeaster/profile.sh
 ```
 
-This line will make sure that once the user runs the solver with the `as_run` command, Code_Aster will initiate. **DO NOT** install the `code-aster-run` package which may be suggested by your operating system. This is an older package of Code_Aster, and should be removed if it has been installed. For `$ASTER_ROOT` use the same path, that was used as prefix for installing Code_Aster.
+where `$ASTER_ROOT` you should replace with the actual path where you build Code_Aster. This line will make sure that once the user runs the just built Code_Aster version with the `as_run` command. If your package manager suggests to install a binary package of Code_Aster (do not install it), you may have not set the `$ASTER_ROOT` path correctly.
 
 #### Test
 
