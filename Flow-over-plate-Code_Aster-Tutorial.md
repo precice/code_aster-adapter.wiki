@@ -39,10 +39,6 @@ Running the script by using `./runall.sh` will, however, not work yet. We must f
 The solid.export file that is included in the zip file is not configured to your local system. You can do this by starting ASTK from your terminal by typing `$astk` and simply hitting enter. From within ASTK open a file, and navigate to solid.astk which is in the solid folder.
 In the Base path field, set the path to the solid folder. Create solid.mess, solid.resu, solid.rmed. For the .comm files, make sure that adapter.comm has UNIT=1, def.comm has UNIT=91 and config.comm has UNIT=90. adapter.comm is the command file that is installed with the [Code_Aster-adapter](Code_Aster-Adapter-Installation-Instructions). For the other files ASTK will give the default UNIT values. Make sure that these correspond with the values in the image below. Lastly, make sure that in ASTK the nodebug mode is toggled. Now that you have updated the solid.astk file, save and export it. Overwrite the solid.export file, and check if solid.export contains values and paths that correspond to your system.
 
-## Setting up the Python Bindings
-
-Because the Code_Aster command files can be supplemented by python code, the Code_Aster-Adapter is written in python. preCICE is written in c++. This means that you will need to [set the python bindings for preCICE](https://github.com/precice/precice/blob/develop/src/precice/bindings/python/README.md).
-
 ## Running the coupled simulation
 
 Before you can run the test-case, some paths need to be changed.
