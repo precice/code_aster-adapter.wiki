@@ -10,23 +10,25 @@ This tutorial is meant to also give some insight in the workflows of Code_Aster 
 You can find the tutorial files in the tutorial repository (**TODO:** Move case and add link).
 This directory contains, among others, the following files:
 
-* **solid.export** - For a Code_Aster test-case, one always creates an export file that links all the separate files of the test-case. It specifies their functionality and the path to their location. The export file also sets some other variables which are system dependent, therefore the export file must be generated on your system using ASTK, as described below.
+* `solid.export` - In a Code_Aster case, there is always an export file that links all the separate case files, specifying their functionality and their location. The export file also sets additional, system-dependent variables, therefore the export file must be generated on your system using ASTK, as described below.
 
-[comment]: <> (Code_Aster works with so-called command files which are the basis of every test-case. The command files define the problem, the boundary conditions, the mesh that is used, etc. In the Code_Aster-Adapter we use three command files.)
+Code_Aster works with _command files_, which are the basis of every simulation case. The command files define the problem, the boundary conditions, the mesh that is used, and more parameters. In the Code_Aster-Adapter, we use three command files:
 
-* **adapter.comm** - This is the main command file of the test-case. Code_Aster starts at this command file, which wraps the solver call in a loop and triggers the coupling operations. Through the INCLUDE command, invoked at the beginning, the other command files are included.
+* `adapter.comm` - This is the main command file of the test-case. Code_Aster starts at this command file, which wraps the solver call in a loop and triggers the coupling operations. Through the INCLUDE command, invoked at the beginning, the other command files are included.
 
-* **def.comm** - The test-case is defined in this command file. It is in charge of setting the mesh, model, materials, initial and boundary conditions.
+* `def.comm` - The test-case is defined in this command file. It is in charge of setting the mesh, model, materials, initial and boundary conditions.
 
-* **config.comm** - This file is used to configure the coupling.
+* `config.comm` - This file is used to configure the coupling.
 
-* **solid.mess**
+We additionally need:
 
-* **solid.mmed**
+* `solid.mess`: **TODO**
 
-* **solid.rmed**
+* `solid.mmed`: **TODO**
 
-The test-case is run by initiating the runall.sh script. This script runs the following command that initiates the Code_Aster test-case:
+* `solid.rmed`: **TODO**
+
+We can run the case using the `runall.sh` script. This script runs the following command that initiates the Code_Aster simulation:
 ```
 as_run --run solid/solid.export
 ```
