@@ -61,13 +61,13 @@ where `$ASTER_ROOT` you should replace with the actual path where you build Code
 
 #### Test
 
-Once the `as_run` command works, we can test the installation by running a test with the following command: 
+We can test the installation of Code_Aster with the following command: 
 ```
 as_run --vers=14.4 --test forma01a
 ```
 
-For a correct installation of the Code_Aster solver, the output should be --- DIAGNOSTIC JOB : OK.
+If everything is as expected, the output should be `--- DIAGNOSTIC JOB : OK`.
 
 !['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/Diagnostic_Job_OK_ctd.png)
 
-If anything fails, please have a look at the Code\_Aster documentation, and feel free to post any questions [here](https://www.precice.org/resources/#contact).
+If anything fails, please have a look at the Code\_Aster documentation, and feel free to [contact us](https://www.precice.org/resources/#contact).
