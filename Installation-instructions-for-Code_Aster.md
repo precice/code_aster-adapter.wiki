@@ -70,4 +70,6 @@ If everything is as expected, the output should be `--- DIAGNOSTIC JOB : OK`.
 
 !['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/Diagnostic_Job_OK_ctd.png)
 
+You can then continue with [installing the Code_Aster adapter for preCICE](Code_Aster-Adapter-Installation-Instructions).
+
 If anything fails, please have a look at the Code\_Aster documentation, and feel free to [contact us](https://www.precice.org/resources/#contact).
