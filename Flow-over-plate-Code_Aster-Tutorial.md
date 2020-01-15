@@ -6,6 +6,8 @@ This tutorial is meant to also give some insight in the workflows of Code_Aster 
 
 **TODO**: Add details
 
+**TODO**: Add reference
+
 ## Required Files
 You can find the tutorial files in the tutorial repository (**TODO:** Move case and add link).
 This directory contains, among others, the following files:
@@ -34,12 +36,14 @@ as_run --run solid/solid.export
 ```
 Running the script by using `./runall.sh` will, however, not work yet. We must first generate the correct export files.
 
+## Configuration
+
 ### Generating the Export file
 
 The solid.export file that is included in the zip file is not configured to your local system. You can do this by starting ASTK from your terminal by typing `$astk` and simply hitting enter. From within ASTK open a file, and navigate to solid.astk which is in the solid folder.
 In the Base path field, set the path to the solid folder. Create solid.mess, solid.resu, solid.rmed. For the .comm files, make sure that adapter.comm has UNIT=1, def.comm has UNIT=91 and config.comm has UNIT=90. adapter.comm is the command file that is installed with the [Code_Aster-adapter](Code_Aster-Adapter-Installation-Instructions). For the other files ASTK will give the default UNIT values. Make sure that these correspond with the values in the image below. Lastly, make sure that in ASTK the nodebug mode is toggled. Now that you have updated the solid.astk file, save and export it. Overwrite the solid.export file, and check if solid.export contains values and paths that correspond to your system.
 
-## Running the coupled simulation
+### System-specific paths
 
 Before you can run the test-case, some paths need to be changed:
 * In `solid/solid.export`, change the paths in lines 38 to 44 respectively to your local system. Make sure to leave the codes after the paths (e.g. `D 20`, `R 6`, etc.). For example:
@@ -56,6 +60,8 @@ Before you can run the test-case, some paths need to be changed:
    ```
    {'base-path': '/path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster',
    ```
+
+## Running the coupled simulation
 
 Everything is now set for your first OpenFOAM-Code_Aster coupling. Run `runFluid.sh` and `runSolid.sh` in two separate terminals to start the coupled simulation.
 
