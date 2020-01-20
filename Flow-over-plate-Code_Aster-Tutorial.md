@@ -41,26 +41,15 @@ The `solid.export` file that is included in the tutorial needs to be configured 
 4. Select (under `D`) the files `solid.mess`, `solid.resu`, `solid.rmed`.
 5. For the `.comm` files, make sure that `adapter.comm` is assigned to `UNIT=1`, `def.comm` is assigned to `UNIT=91`, and `config.comm` has `UNIT=90`. The `adapter.comm` is the command file that comes with the [Code_Aster adapter](Code_Aster-Adapter-Installation-Instructions). For the rest of the files, ASTK will give the default UNIT values. Make sure that these correspond to the values in the image below. Lastly, make sure that in ASTK, the `nodebug` mode is selected.
 6. Now that you have updated the `solid.astk` file, save and export it.
-7. Click "Run" to generate the rest of the files.
+7. Click "Run" to generate the rest of the files. You can then quit ASTK.
 
 ![ASTK configuration](https://github.com/precice/code_aster-adapter/wiki/images/astk-settings.png)
 
-### System-specific paths
+### Adjusting the adapter configuration file
 
-Before you can run the test-case, some paths need to be changed:
-* In `solid/solid.export`, change the paths in lines 38 to 44 respectively to your local system. Make sure to leave the codes after the paths (e.g. `D 20`, `R 6`, etc.). For example:
+Before you can run the test-case, you need an additional change: In `config.comm`, change the `base-path` in line 2 to the path of the tutorial folder on your local system. For example:
    ```
-   F comm /path/to/code_aster-adapter/cht/adapter.comm D  1
-   F mmed /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.mmed D  20
-   F comm /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/../config.comm D  90
-   F comm /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/def.comm D  91
-   F mess /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.mess R  6
-   F rmed /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.rmed R  80
-   F resu /path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster/solid/solid.resu R  8
-   ```
-* In `config.comm`, change the `base-path` in line 2 to the path of the tutorial folder on your local system. For example:
-   ```
-   {'base-path': '/path/to/code_aster-adapter/tutorials/buoyantSimpleFoam-aster',
+   {'base-path': '/home/tester/code_aster-adapter/tutorials/buoyantSimpleFoam-aster',
    ```
 
 ## Running the coupled simulation
