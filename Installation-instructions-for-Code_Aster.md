@@ -34,7 +34,7 @@ python3 setup.py install --prefix=$ASTER_ROOT
 ``` 
 The installation will ask you to confirm the automatically-set environment soon after it starts. Make sure that none of the dependencies listed are missing, and that there are no unexpected messages. It can happen that some optional dependencies (such as nedit, geany or gvim) are not found, this is not a problem. Once confirmed that everything is correct, you can go ahead and tell the terminal to continue the installation.
 
-![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/Configurations1_ctd.png)
+![Example of configurations before the 'installation go-ahead'](https://github.com/precice/code_aster-adapter/wiki/images/Configurations1_ctd.png)
 
 Code_Aster and the bundled dependencies will now be built. This can take a while.
 After the installation is done, check that all tools have been installed correctly. If a tool was not installed correctly, one should go through the log file, and try to run the installation again. Alternatively, a tool can be installed manually, and its home directory can be set in `setup.cfg`. In this case, make sure that the required version of the tool is installed. For Code_Aster 14.4 the bundled dependency versions are:
@@ -49,7 +49,7 @@ After the installation is done, check that all tools have been installed correct
 * mumps 5.1.2
 * homard 11.12
 
-![Terminal output for a successfull installation](https://github.com/precice/code_aster-adapter/wiki/Successfull_Installation1_ctd.png)
+![Terminal output for a successfull installation](https://github.com/precice/code_aster-adapter/wiki/images/Successfull_Installation1_ctd.png)
 
 Once the solver has been installed successfully, add the following line to the bashrc (run `gedit ~/.bashrc`) and start a new session:
 
@@ -68,7 +68,7 @@ as_run --vers=14.4 --test forma01a
 
 If everything is as expected, the output should be `--- DIAGNOSTIC JOB : OK`.
 
-!['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/Diagnostic_Job_OK_ctd.png)
+!['Diagnostic OK' output after a test was run successfully](https://github.com/precice/code_aster-adapter/wiki/images/Diagnostic_Job_OK_ctd.png)
 
 You can then continue with [installing the Code_Aster adapter for preCICE](Code_Aster-Adapter-Installation-Instructions).
 
