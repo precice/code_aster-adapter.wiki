@@ -37,7 +37,7 @@ The `solid.export` file that is included in the tutorial needs to be configured 
 1. Start `astk` from your terminal.
 2. Click "File > Open..." and select the file `solid/solid.astk`.
 3. In the Base path field, set the path to your `solid/` directory.
-4. Select (under `D`) the files `solid.mess`, `solid.resu`, `solid.rmed`.
+4. Select (under `D`) the files `solid.mess`, `solid.resu`, `solid.rmed`, `def.comm`.
 5. For the `.comm` files, make sure that `adapter.comm` is assigned to `UNIT=1`, `def.comm` is assigned to `UNIT=91`, and `config.comm` has `UNIT=90`. The `adapter.comm` is the command file that comes with the [Code_Aster adapter](Code_Aster-Adapter-Installation-Instructions). For the rest of the files, ASTK will give the default UNIT values. Make sure that these correspond to the values in the image below. Lastly, make sure that in ASTK, the `nodebug` mode is selected.
 6. Now that you have updated the `solid.astk` file, save and export it.
 7. Click "Run" to generate the rest of the files. You can then quit ASTK.
