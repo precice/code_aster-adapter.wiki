@@ -4,31 +4,30 @@ This tutorial is meant to also give some insight in the workflows of Code_Aster 
 
 ## Case Description
 
-**TODO**: Add details
-
-**TODO**: Add reference
+The setup for this tutorial is identical to the flow over [heated plate using OpenFOAM](https://github.com/precice/openfoam-adapter/wiki/Tutorial-for-CHT:-Flow-over-a-heated-plate#case-setup). In  this tutorial OpenFOAM is used as the solver for the fluid domain, and Code-Aster is the solver for the solid domain.
 
 ## Required Files
 You can find the tutorial files in the tutorial repository (**TODO:** Move case and add link).
 This directory contains, among others, the following files:
 
-* `solid.export` - In a Code_Aster case, there is always an export file that links all the separate case files, specifying their functionality and their location. The export file also sets additional, system-dependent variables, therefore the export file must be generated on your system using ASTK, as described below.
+* `solid.astk`: In a Code_Aster case, there is always an export file that links all the separate case files, specifying their functionality and their location. The export file also sets additional, system-dependent variables therefore it must be generated from `solid.astk`. The export file is to be generated from the `solid.astk` file, which can be done in ASTK as described below.
+
+* `solid.mmed`: This is the file that contains the mesh of the solid domain for Code_Aster. It can be opened and adapted with [Salome Meca](https://www.code-aster.org/spip.php?article303).
 
 Code_Aster works with _command files_, which are the basis of every simulation case. The command files define the problem, the boundary conditions, the mesh that is used, and more parameters. In the Code_Aster-Adapter, we use three command files:
 
-* `adapter.comm` - This is the main command file of the test-case. Code_Aster starts at this command file, which wraps the solver call in a loop and triggers the coupling operations. Through the INCLUDE command, invoked at the beginning, the other command files are included.
+* `adapter.comm`: This is the main command file of a Code_Aster coupling. Code_Aster starts at this command file, which wraps the solver call in a loop and triggers the coupling operations. Through the INCLUDE command, invoked at the beginning, the other command files are included. This file is part of the [Code_Aster adapter](https://github.com/precice/code_aster-adapter/wiki/Code_Aster-Adapter-Installation-Instructions).
 
-* `def.comm` - The test-case is defined in this command file. It is in charge of setting the mesh, model, materials, initial and boundary conditions.
+* `def.comm`: The test-case is defined in this command file. It is in charge of setting the mesh, model, materials, initial and boundary conditions. This file is case specific and is found in the tutorial repository (**TODO:** Move case and add link).
 
-* `config.comm` - This file is used to configure the coupling.
+* `config.comm`: This file is used to configure the coupling. This file is part of the [Code_Aster adapter](https://github.com/precice/code_aster-adapter/wiki/Code_Aster-Adapter-Installation-Instructions)
 
-We additionally need:
 
-* `solid.mess`: **TODO**
+Additionally, the following files are created when the coupling is run:
 
-* `solid.mmed`: **TODO**
+* `solid.mess`: An output (message) file, which contains the Code_Aster log of a run.
 
-* `solid.rmed`: **TODO**
+* `solid.rmed`: This file is the 'result mesh' file, and has the same format as the mesh file `solid.mmed`. It contains the result of the solid domain after a run, and can be opened with [Salome Meca](https://www.code-aster.org/spip.php?article303).
 
 ## Configuration
 
@@ -43,7 +42,7 @@ The `solid.export` file that is included in the tutorial needs to be configured 
 6. Now that you have updated the `solid.astk` file, save and export it.
 7. Click "Run" to generate the rest of the files. You can then quit ASTK.
 
-![ASTK configuration](https://github.com/precice/code_aster-adapter/wiki/images/astk-settings.png)
+![ASTK configuration](https://github.com/precice/code_aster-adapter/wiki/images/astk-settings-1.png)
 
 ### Adjusting the adapter configuration file
 
@@ -63,4 +62,4 @@ as_run --run solid/solid.export
 
 ## Quick Tutorial
 
-**TODO**
+Clone this repository, and generate a `solid.export` file by exporting the `solid.astk` file as an export file in ASTK. Then open two terminals and navigate to the `buoyantSimpleFoam-aster/` folder. In here run `./runSolid.sh` in one terminal, and `./runFluid.sh` in the second terminal.
