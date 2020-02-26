@@ -39,7 +39,7 @@ The `solid.export` file that is included in the tutorial needs to be configured 
 3. In the Base path field, set the path to your `solid/` directory.
 4. Select under `D` (input) the files `adapter.comm`, `solid.mmed`, `config.comm`, `def.comm`. Select under `R` (output) the files `solid.mess`, `solid.rmed`, `solid.resu`.
 5. For the `.comm` files, make sure that `adapter.comm` is assigned to `UNIT=1`, `def.comm` is assigned to `UNIT=91`, and `config.comm` has `UNIT=90`. The `adapter.comm` is the command file that comes with the [Code_Aster adapter](Code_Aster-Adapter-Installation-Instructions). For the rest of the files, ASTK will give the default UNIT values. Make sure that these correspond to the values in the image below. Lastly, make sure that in ASTK, the `nodebug` mode is selected.
-6. Lastly, add a new field of type "repe", by pressing the "add page" button on the right. In this field add the folder `REPE_OUT` located in the solid folder as shown in the image below. Consequentially create this folder on your system inside the solid folder. This `REPE_OUT` folder will hold the `rmed` output files of Code_Aster.
+6. Lastly, add a new field of type `repe`, by pressing the `Add Entry` button on the right. In this field, point `REPE_OUT` to be located in the solid directory, as shown in the image below. Make sure to also create this directory on your system. This `REPE_OUT` folder will hold the `rmed` output files of Code_Aster.
 7. Now that you have updated the `solid.astk` file, save and export it.
 8. Click "Run" to generate the rest of the files. You can then quit ASTK.
 
@@ -63,12 +63,16 @@ as_run --run solid/solid.export
 
 ## Post-processing
 There are two methods to visualize the results for Code_Aster:
-* Salome-Meca is a intergated graphical interface which also offers a post-processing unit called ParaViS. The nice thing about ParaViS, is that it can open both the results of OpenFOAM and Code-Aster at the same time. It can be downloaded from [code-aster.org](https://www.code-aster.org/spip.php?article303). Please make sure to have salome-meca 2018 or newer, otherwise the med files cannot be opened. Before installing Salome-Meca, please make sure that the environment on your system uses python 2.7 (see issue [here](https://code-aster.org/forum2/viewtopic.php?id=23294)).
-* GMSH is a stand-alone visualization tool that can open files of `med` format. It can be installed [here](http://gmsh.info/). Please make sure to get a version that is compatible with med 4.0 (e.g. GMSH 4.5.2).
+* [Salome-Meca](https://www.code-aster.org/spip.php?article303) is a intergated graphical interface, which also offers a post-processing unit called ParaViS (based on ParaView). The nice thing about ParaViS, is that it can open both the results of OpenFOAM and Code-Aster at the same time. Please make sure to have salome-meca 2018 or newer, as the med files are not compatible with older versions. Before installing Salome-Meca, please make sure that the environment on your system uses Python 2.7 (see the respective [Salome-Meca issue](https://code-aster.org/forum2/viewtopic.php?id=23294)).
+* [GMSH](http://gmsh.info/) is a stand-alone visualization tool that can open files of `med` format. Please make sure to get a version that is compatible with med 4.0 (GMSH 4.5 is known to work).
 
 ## Using Paravis
 
-Firstly, please toggle the ParaViS view in Salome-Meca by selecting the icon in the top of the screen. For visualizing the results of the fluid solver, go to `file -> Open ParaView File` and select `Fluid.OpenFOAM`. If you're asked to choose a reader, please select "OpenFOAMReader" and press press apply to visualize the result. For visualizing the result of the solid solver, again press `Open ParaView File` and select the `output-..rmed` group. Again press apply to visualize the result. After setting the temperature scale for both domains to 300-310 K, the following result is given for timestep 200.
+Firstly, enable the ParaViS view in Salome-Meca by selecting the icon in the top of the screen.
+
+For visualizing the results of the fluid solver, go to `File -> Open ParaView File` and select `Fluid.OpenFOAM`. If you're asked to choose a reader, please select `OpenFOAMReader` and press click `Apply` to visualize the result.
+
+For visualizing the result of the solid solver, press again `Open ParaView File` and select the `output-..rmed` group. Again, click `Apply` to visualize the result. After setting the temperature scale for both domains to 300-310 K, the following result is given for timestep 200:
 
 ![ParaViS Post-processing](https://github.com/precice/code_aster-adapter/wiki/images/Post-processing.png)
 
