@@ -1,6 +1,6 @@
 Welcome to the code_aster-adapter wiki!
 
-This adapter is meant for coupling Code_Aster with preCICE. It is currently available for preCICE V2.0 and Code_Aster V14.4.
+This adapter is meant for coupling [Code_Aster](www.code-aster.org) to other solvers using the coupling tool [preCICE](www.precice.org). It is currently available for preCICE V2.0 and Code_Aster V14.4.
 
 Since Code_Aster works with 'command files' that include integrated python code, you will need to additionally install the python bindings for preCICE to use this adapter.
 
