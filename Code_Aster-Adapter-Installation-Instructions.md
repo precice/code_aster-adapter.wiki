@@ -1,5 +1,5 @@
 #### Prerequisites
-Make sure that you have already installed [preCICE](https://github.com/precice/precice/wiki/Get-preCICE), the [preCICE Python bindings](https://github.com/precice/python-bindings), and [Code_Aster](https://github.com/precice/code_aster-adapter/wiki/Installation-instructions-for-Code_Aster). Currently the adapter supports preCICE v4.1 and Code_Aster v14.4. We are currently working on updating the adapter for the latest version of preCICE.
+Make sure that you have already installed [preCICE](https://github.com/precice/precice/wiki/Get-preCICE), the [preCICE Python bindings](https://github.com/precice/python-bindings), and [Code_Aster](https://github.com/precice/code_aster-adapter/wiki/Installation-instructions-for-Code_Aster). Currently the adapter supports preCICE V2.0 and Code_Aster V14.4. 
 
 #### Get the Code_Aster adapter
 
