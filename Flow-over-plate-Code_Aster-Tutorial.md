@@ -56,6 +56,17 @@ Before you can run the test-case, you need an additional change: In `config.comm
    ```
 --->
 
+### Setting the preCICE exchange directory
+
+We currently need to manually set the `exchange-dir` in the `m2n:sockets` node:
+
+```diff
+- <m2n:sockets from="Fluid" to="Solid" exchange-dir=".."/>
++ <m2n:sockets from="Fluid" to="Solid" exchange-dir="/path/to/this/directory"/>
+```
+
+We are [working on making this step automatic](https://github.com/precice/code_aster-adapter/issues/20).
+
 ## Running the coupled simulation
 
 Everything is now set for your first OpenFOAM-Code_Aster coupling. Run `Allrun` in a terminal, or run `runFluid` and `runSolid` in two separate terminals to start the coupled simulation.
