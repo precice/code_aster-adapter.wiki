@@ -4,7 +4,7 @@ This tutorial is meant to also give some insight in the workflows of Code_Aster 
 
 ## Case Description
 
-The setup for this tutorial is identical to the flow over [heated plate using OpenFOAM](https://github.com/precice/openfoam-adapter/wiki/Tutorial-for-CHT:-Flow-over-a-heated-plate#case-setup). In  this tutorial OpenFOAM is used as the solver for the fluid domain, and Code-Aster is the solver for the solid domain.
+The setup for this tutorial is similar to the [flow over a heated plate using OpenFOAM](https://github.com/precice/openfoam-adapter/wiki/Tutorial-for-CHT:-Flow-over-a-heated-plate#case-setup). In  this tutorial OpenFOAM is used as the solver for the fluid domain, and Code-Aster is the solver for the solid domain. A difference here is that we are using a steady-state OpenFOAM solver (buoyantSimpleFoam, instead of the transient buoyantPimpleFoam), for demonstration purposes, therefore the results between the two tutorials are not comparable.
 
 ## Required Files
 You can find the tutorial files in the [tutorial repository](https://github.com/precice/tutorials/tree/CA_OpenFOAM/CHT/flow-over-plate/buoyantSimpleFoam-aster).
