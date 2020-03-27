@@ -61,8 +61,8 @@ Before you can run the test-case, you need an additional change: In `config.comm
 We currently need to manually set the `exchange-dir` in the `m2n:sockets` node:
 
 ```diff
-- <m2n:sockets from="Fluid" to="Solid" exchange-dir=".."/>
-+ <m2n:sockets from="Fluid" to="Solid" exchange-dir="/path/to/this/directory"/>
+- <m2n:sockets from="Fluid" to="Solid" exchange-directory=".."/>
++ <m2n:sockets from="Fluid" to="Solid" exchange-directory="/path/to/this/directory"/>
 ```
 
 We are [working on making this step automatic](https://github.com/precice/code_aster-adapter/issues/20).
