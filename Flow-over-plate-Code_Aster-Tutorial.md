@@ -58,14 +58,15 @@ Before you can run the test-case, you need an additional change: In `config.comm
 
 ### Setting the preCICE exchange directory
 
-We currently need to manually set the `exchange-dir` in the `m2n:sockets` node:
+We currently need to manually set the `exchange-directory` in the `m2n:sockets` node:
 
 ```diff
-- <m2n:sockets from="Fluid" to="Solid" exchange-directory=".."/>
-+ <m2n:sockets from="Fluid" to="Solid" exchange-directory="/path/to/this/directory"/>
+<!-- TODO: Give an absolute path for the exchange-directory, as Code_Aster starts in /tmp/ -->
+- <m2n:sockets from="Fluid" to="Solid" exchange-directory="/path/to/tutorials/CHT/flow-over-plate/buoyantSimpleFoam-aster"/>
++ <m2n:sockets from="Fluid" to="Solid" exchange-directory="/home/tester/tutorials/CHT/flow-over-plate/buoyantSimpleFoam-aster"/>
 ```
 
-We are [working on making this step automatic](https://github.com/precice/code_aster-adapter/issues/20).
+See the respective [issue](https://github.com/precice/code_aster-adapter/issues/20) for more details on why this is needed.
 
 ## Running the coupled simulation
 
