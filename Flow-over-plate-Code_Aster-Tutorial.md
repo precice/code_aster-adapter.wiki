@@ -12,6 +12,8 @@ The `Solid` directory contains, among others, the following files:
 
 * `solid.astk`: In a Code_Aster case, there is always an export file that links all the separate case files, specifying their functionality and their location. The export file also sets additional, system-dependent variables. The export file is to be generated from the `solid.astk` file, which can be done in ASTK as described below.
 
+* `example.export`: This is an exemplary export file to run this tutorial. Apart from being a reference example for the `solid.export` file that is to be generated, it can be used to run this tutorial without using ASTK for generating `solid.export`. See [Alternative: Skipping ASTK configuration below](#Alternative:-Skipping-ASTK-configuration) for more information.
+
 * `solid.mmed`: This is the file that contains the mesh of the solid domain for Code_Aster. It can be opened and adapted with [Salome Meca](https://www.code-aster.org/spip.php?article303).
 
 Code_Aster works with _command files_, which are the basis of every simulation case. The command files define the problem, the boundary conditions, the mesh that is used, and more parameters. When we couple Code_Aster with preCICE, we mainly use three command files:
@@ -35,7 +37,7 @@ Additionally, the following files are created when the coupling is run:
 
 ### Generating the Export file
 
-The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK:
+The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK. Alternatively, you can skip the generation of `solid.export`, and use the [exemplary export](#Alternative:-Skipping-ASTK-configuration) file provided. Please keep in mind that generating `solid.export` through ASTK, will tune Code_Aster to your local system and run more efficiently:
 1. Start `astk` from your terminal.
 2. Click "File > Open..." and select the file `solid/solid.astk`.
 3. In the Base path field, set the path to your `solid/` directory. If you then put your cursor in one of the fields below, and then click on the Base path-field, astk will auto-fill the selected field with the base path (although this seems to not always work - please [let us know](https://www.precice.org/resources/#contact) if you find a better way).
@@ -56,14 +58,21 @@ Before you can run the test-case, you need an additional change: In `config.comm
    ```
 --->
 
+### Alternative: Skipping ASTK configuration
+This alternative is provided to do a quick test-run of this tutorial. Please open `Solid/example.export`, set `/home/tester/` in the beginning of the file to the Code_Aster root directory on your system, and change `/home/tester/` in the last few lines, such that the export file points to correct locations on your system for the files required to run the tutorial. After you have set the preCICE exchange directory, you can run the tutorial using the following line:
+
+```
+as_run --run Solid/example.export
+```
+
+For bigger problems that require efficient solving, please use ASTK to generate `solid.export`.
+
 ### Setting the preCICE exchange directory
 
 We currently need to manually set the `exchange-directory` in the `m2n:sockets` node:
 
-```diff
-<!-- TODO: Give an absolute path for the exchange-directory, as Code_Aster starts in /tmp/ -->
-- <m2n:sockets from="Fluid" to="Solid" exchange-directory="/path/to/tutorials/CHT/flow-over-plate/buoyantSimpleFoam-aster"/>
-+ <m2n:sockets from="Fluid" to="Solid" exchange-directory="/home/tester/tutorials/CHT/flow-over-plate/buoyantSimpleFoam-aster"/>
+```
+<m2n:sockets from="Fluid" to="Solid" exchange-directory="/home/tester/tutorials/CHT/flow-over-plate/buoyantSimpleFoam-aster"/>
 ```
 
 See the respective [issue](https://github.com/precice/code_aster-adapter/issues/20) for more details on why this is needed.
