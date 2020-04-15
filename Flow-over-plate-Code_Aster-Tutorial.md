@@ -12,7 +12,7 @@ The `Solid` directory contains, among others, the following files:
 
 * `solid.astk`: In a Code_Aster case, there is always an export file that links all the separate case files, specifying their functionality and their location. The export file also sets additional, system-dependent variables. The export file is to be generated from the `solid.astk` file, which can be done in ASTK as described below.
 
-* `example.export`: This is an exemplary export file to run this tutorial. Apart from being a reference example for the `solid.export` file that is to be generated, it can be used to run this tutorial without using ASTK for generating `solid.export`. See [Alternative: Skipping ASTK configuration below](#Alternative:-Skipping-ASTK-configuration) for more information.
+* `example.export`: This is an exemplary export file to run this tutorial. Apart from being a reference example for the `solid.export` file that is to be generated, it can be used to run this tutorial without using ASTK for generating `solid.export`. See [Alternative: Skipping ASTK configuration below](#alternative-skipping-astk-configuration) for more information.
 
 * `solid.mmed`: This is the file that contains the mesh of the solid domain for Code_Aster. It can be opened and adapted with [Salome Meca](https://www.code-aster.org/spip.php?article303).
 
@@ -37,7 +37,7 @@ Additionally, the following files are created when the coupling is run:
 
 ### Generating the Export file
 
-The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK. Alternatively, you can skip the generation of `solid.export`, and use the [exemplary export](#Alternative:-Skipping-ASTK-configuration) file provided. Please keep in mind that generating `solid.export` through ASTK, will tune Code_Aster to your local system and run more efficiently:
+The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK. Alternatively, you can skip the generation of `solid.export`, and use the [exemplary export](#alternative-skipping-astk-configuration) file provided. Please keep in mind that generating `solid.export` through ASTK, will tune Code_Aster to your local system and run more efficiently:
 1. Start `astk` from your terminal.
 2. Click "File > Open..." and select the file `solid/solid.astk`.
 3. In the Base path field, set the path to your `solid/` directory. If you then put your cursor in one of the fields below, and then click on the Base path-field, astk will auto-fill the selected field with the base path (although this seems to not always work - please [let us know](https://www.precice.org/resources/#contact) if you find a better way).
