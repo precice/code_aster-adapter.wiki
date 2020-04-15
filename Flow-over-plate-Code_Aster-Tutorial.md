@@ -37,7 +37,7 @@ Additionally, the following files are created when the coupling is run:
 
 ### Generating the Export file
 
-The `solid.export` file that is included in the tutorial needs to be configured for your local system. You can generate this file using ASTK. Alternatively, you can skip the generation of `solid.export`, and use the [exemplary export](#alternative-skipping-astk-configuration) file provided. Please keep in mind that generating `solid.export` through ASTK, will tune Code_Aster to your local system and run more efficiently:
+The `solid.export` file that is included in the tutorial needs to be configured for your local system. Alternatively, you can skip the generation of `solid.export`, and use the [exemplary export](#alternative-skipping-astk-configuration) file provided. Please keep in mind that generating `solid.export` through ASTK, will tune Code_Aster to your local system and run more efficiently. To generate this file using ASTK, follow these steps:
 1. Start `astk` from your terminal.
 2. Click "File > Open..." and select the file `solid/solid.astk`.
 3. In the Base path field, set the path to your `solid/` directory. If you then put your cursor in one of the fields below, and then click on the Base path-field, astk will auto-fill the selected field with the base path (although this seems to not always work - please [let us know](https://www.precice.org/resources/#contact) if you find a better way).
