@@ -1,11 +1,1 @@
-[Wiki home](Home)
-
-## Start here
-* [Get preCICE](https://github.com/precice/precice/wiki/Get-preCICE)
-* [Get the Python bindings](https://github.com/precice/python-bindings)
-* [Get Code_Aster](https://github.com/precice/code_aster-adapter/wiki/Installation-instructions-for-Code_Aster)
-* [Get the adapter](Code_Aster-Adapter-Installation-Instructions)
-
-## Tutorials
-
-* [Flow-over-plate](Flow-over-plate-Code_Aster-Tutorial)
+We moved these pages to the preCICE website: https://www.precice.org/adapter-code_aster.html
